@@ -1,5 +1,5 @@
-159
+162
 https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/latest/download/AccessTechHub.apk
-Explore's three buttons are full-width rows with a description line under each.
-No word breaks anywhere on Explore.
-The bottom tab label always fits on one line.
+Explore and My Account now open with the same banner as Home.
+Post text no longer scrolls over the greeting on Home.
+A tap can no longer close the app; a failure is caught and written to the error log.
