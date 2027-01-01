@@ -1,8 +1,6 @@
-155
-https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/download/155/AccessTechHub-155.apk
-Home no longer hides the last post's buttons behind the admin bar.
-The bottom tabs no longer cut off "My Account".
-The new update screen no longer repeats its labels.
-The admin button on Home now says "Post update".
-The Welcome description is left-aligned, and the logo no longer shows its square background.
-Go Live stacks the course and audience controls at full width.
+156
+https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/download/156/AccessTechHub-156.apk
+Each list now shows its own name beside the back arrow.
+The meaningless "24 people" count is gone; a row shows who it was meant for or a one-line description.
+Repeated labels and placeholders removed on every posting screen.
+Item and its More button sit as one row.
