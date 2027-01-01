@@ -1,5 +1,5 @@
-166
+167
 https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/latest/download/AccessTechHub.apk
-Admin pages refuse accounts without permission.
-Explore rows have one action, with Share, Edit and Delete on the item's page.
-Registered people on My Courses needs the see-students permission.
+The update screen reads the build fresh every time it opens.
+An installed download is cleared, with no Update button and no second offer.
+The version refreshes on About and Settings.
