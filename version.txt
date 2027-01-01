@@ -1,6 +1,5 @@
-165
+166
 https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/latest/download/AccessTechHub.apk
-Lists show only the person's full name.
-The whole row opens the person, and the More button is gone.
-A long name shrinks to fit instead of breaking.
-Edit, Make admin, Permissions and Delete are on the person's page.
+Admin pages refuse accounts without permission.
+Explore rows have one action, with Share, Edit and Delete on the item's page.
+Registered people on My Courses needs the see-students permission.
