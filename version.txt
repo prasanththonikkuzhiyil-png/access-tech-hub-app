@@ -1,5 +1,5 @@
-168
+174
 https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/latest/download/AccessTechHub.apk
-Lists show only the person's full name.
-The greeting uses a person's first name, and no name when the account is an organisation.
+The app opens normally again.
 Home shows nothing at all when there are no updates.
+Lists show only the person's full name.
