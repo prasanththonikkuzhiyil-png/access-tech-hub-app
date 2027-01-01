@@ -1,5 +1,5 @@
-176
+183
 https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/latest/download/AccessTechHub.apk
-The greeting shows the account's full name, with Dear.
-The buttons stay at the bottom of Home, above the tab bar.
-A crash now writes its reason to Download/Access Tech Hub crashes.
+Each row in the admin lists has a More menu for edit, delete and role changes.
+An admin or the owner can set a student's attendance by hand.
+The app opens normally.
