@@ -1,5 +1,8 @@
-153
-https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/download/153/AccessTechHub-153.apk
-The download shows its progress at the bottom with a Cancel that stops it.
-The Update button appears in the same place when the download finishes.
-About is short now, with a What's new line for the build you are running and a Read more link.
+155
+https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/download/155/AccessTechHub-155.apk
+Home no longer hides the last post's buttons behind the admin bar.
+The bottom tabs no longer cut off "My Account".
+The new update screen no longer repeats its labels.
+The admin button on Home now says "Post update".
+The Welcome description is left-aligned, and the logo no longer shows its square background.
+Go Live stacks the course and audience controls at full width.
