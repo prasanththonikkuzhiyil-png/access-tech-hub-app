@@ -1,10 +1,8 @@
-157
+158
 https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/latest/download/AccessTechHub.apk
-Emails no longer break in the middle of a word.
-"These details come from their account" appears once, under the name.
-One date format everywhere: 3 May 1996.
-Phone numbers show the country code.
-Every tappable row has a chevron.
-Tab labels fit on one line.
-My Courses has a heading over both lists.
-Every My Account row is the same height.
+Emails no longer break in the middle of a word, in every list.
+Full stops removed from count lines.
+The update screen states the build once.
+Settings is all card rows, with a description on every one.
+Delete account is separated and shown in red.
+Developer feedback no longer shows the report file name.
