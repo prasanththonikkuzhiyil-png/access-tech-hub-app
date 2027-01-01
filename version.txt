@@ -1,2 +1,5 @@
-147
-https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/download/147/AccessTechHub-147.apk
+153
+https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/download/153/AccessTechHub-153.apk
+The download shows its progress at the bottom with a Cancel that stops it.
+The Update button appears in the same place when the download finishes.
+About is short now, with a What's new line for the build you are running and a Read more link.
