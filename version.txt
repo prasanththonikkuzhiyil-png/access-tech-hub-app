@@ -1,5 +1,5 @@
-174
+176
 https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/latest/download/AccessTechHub.apk
-The app opens normally again.
-Home shows nothing at all when there are no updates.
-Lists show only the person's full name.
+The greeting shows the account's full name, with Dear.
+The buttons stay at the bottom of Home, above the tab bar.
+A crash now writes its reason to Download/Access Tech Hub crashes.
