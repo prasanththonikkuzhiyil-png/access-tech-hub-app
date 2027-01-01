@@ -1,5 +1,5 @@
-167
+168
 https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/latest/download/AccessTechHub.apk
+The greeting uses a person's first name, and no name when the account is an organisation.
+Home shows nothing at all when there are no updates.
 The update screen reads the build fresh every time it opens.
-An installed download is cleared, with no Update button and no second offer.
-The version refreshes on About and Settings.
