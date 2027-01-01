@@ -1,5 +1,5 @@
-174
+175
 https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/latest/download/AccessTechHub.apk
-The app opens normally again.
-Home shows nothing at all when there are no updates.
-Lists show only the person's full name.
+The greeting shows the full name with Dear, and follows the clock.
+Festival days show that festival's greeting.
+The buttons stay at the bottom of Home, above the tab bar.
