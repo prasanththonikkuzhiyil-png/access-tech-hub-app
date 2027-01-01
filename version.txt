@@ -1,8 +1,5 @@
-158
+159
 https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/latest/download/AccessTechHub.apk
-Emails no longer break in the middle of a word, in every list.
-Full stops removed from count lines.
-The update screen states the build once.
-Settings is all card rows, with a description on every one.
-Delete account is separated and shown in red.
-Developer feedback no longer shows the report file name.
+Explore's three buttons are full-width rows with a description line under each.
+No word breaks anywhere on Explore.
+The bottom tab label always fits on one line.
