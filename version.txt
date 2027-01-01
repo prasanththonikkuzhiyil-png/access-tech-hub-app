@@ -1,5 +1,6 @@
-163
+164
 https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/latest/download/AccessTechHub.apk
-The demo content is gone; each list shows only what is posted from the admin side.
-Explore and My Account open with the same banner as Home.
-A tap can no longer close the app.
+Phone numbers are tappable, with Call, WhatsApp and Telegram.
+Email addresses open the phone's email app.
+Every link carries the country code.
+The demo content is gone.
