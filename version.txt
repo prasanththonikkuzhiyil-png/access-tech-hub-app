@@ -1,5 +1,5 @@
-162
+163
 https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/latest/download/AccessTechHub.apk
-Explore and My Account now open with the same banner as Home.
-Post text no longer scrolls over the greeting on Home.
-A tap can no longer close the app; a failure is caught and written to the error log.
+The demo content is gone; each list shows only what is posted from the admin side.
+Explore and My Account open with the same banner as Home.
+A tap can no longer close the app.
