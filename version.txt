@@ -1,5 +1,5 @@
-168
+172
 https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/latest/download/AccessTechHub.apk
-The greeting uses a person's first name, and no name when the account is an organisation.
-Home shows nothing at all when there are no updates.
+The greeting shows the full name, with Dear, and follows the clock.
+Festival days show that festival's greeting instead.
 The update screen reads the build fresh every time it opens.
