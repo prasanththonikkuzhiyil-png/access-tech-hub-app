@@ -1,6 +1,10 @@
-156
-https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/download/156/AccessTechHub-156.apk
-Each list now shows its own name beside the back arrow.
-The meaningless "24 people" count is gone; a row shows who it was meant for or a one-line description.
-Repeated labels and placeholders removed on every posting screen.
-Item and its More button sit as one row.
+157
+https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/latest/download/AccessTechHub.apk
+Emails no longer break in the middle of a word.
+"These details come from their account" appears once, under the name.
+One date format everywhere: 3 May 1996.
+Phone numbers show the country code.
+Every tappable row has a chevron.
+Tab labels fit on one line.
+My Courses has a heading over both lists.
+Every My Account row is the same height.
