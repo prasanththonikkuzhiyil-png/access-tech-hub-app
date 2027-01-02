@@ -1,5 +1,9 @@
-183
+199
 https://github.com/prasanththonikkuzhiyil-png/access-tech-hub-app/releases/latest/download/AccessTechHub.apk
-Each row in the admin lists has a More menu for edit, delete and role changes.
-An admin or the owner can set a student's attendance by hand.
-The app opens normally.
+Manage people: Owner, Admin, User and Student lists that stay up to date on their own.
+Courses: add, edit and delete a course, with name, taken by, description, syllabus and terms.
+Remove a student from one course.
+Notifications when a live class starts or something new is posted.
+Make owner, and ownership can be moved while at least one owner always remains.
+The privacy policy can be edited from inside the app.
+Six permissions the owner sets for each admin.
